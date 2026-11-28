@@ -1,0 +1,15 @@
+    public class Tester {
+    public static void main(String[] args) {
+        Book kitab=new Book("AP CSA","Sedat"); //calls on first
+        Book book=new Book("Study Guide"); //Calls on second
+        Book misteri=new Book(); //Calls on third
+        System.out.println(kitab.borrow()); //Expected:True
+        kitab.giveBack();
+        System.out.println(kitab.borrow());  //Expected:True
+        book.setAuthor("Dr Ediz");
+        System.out.println(book.sameAuthor(kitab));  //Expected:False
+        System.out.println(misteri.morePopular(kitab));  //Requested:AP CSA by Sedat [false] (I initially expected wrong)
+        System.out.println(Book.getBookCount());  //Expected:3
+    }
+}
+
