@@ -1,1 +1,49 @@
+* related to abstraction
 
+Object Oriented Design
+IDentifily Classes from an sentence to make by nouns (isims), rest is kinda clearer.
+
+UML Class Diagrams
+Make identifying diagrams (private/public or statis or return type): More formal: UML
+appdiagrams.net
+creately.com
+
+Abstraction
+Focusing on the main idea. I think a very effective abstractipn may be the Class diagrams.
+
+Data Abstraction
+Abstract properties of it vs what specifically it is/does etc
+
+Procedural Abstraction
+Knowing what a procedure does NOT HOW.
+Method Decomposition: BReaking to smaller methods to simplify?
+Qoute from the text: 
+Organization and Reducing Complexity: organize your program into small sections of code by function to reduce its complexity. Divide a problem into subproblems to solve it a piece at a time.
+Reusing Code: avoid repetition of code. Reuse code by putting it in a method and calling it whenever needed.
+Maintainability and Debugging: smaller methods are easier to debug and understand than searching through a large main method.
+Can change the method without affecting how method users use them.
+Avoid repetition
+
+
+Bonus: İnstance vs Class variable
+
+
+
+Impact of Program Design
+System Reliability
+Programer's Ethical Dilemmas
+
+
+
+Public vs Priv Class
+İn it instance Variables other variables and methods
+
+Data encapsulation
+Details of class is private: Eg variables
+
+İnstance Variables: Specigic to the object of that class.
+
+Instance metho: return for that specific object
+
+
++Constructors
