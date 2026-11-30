@@ -1,0 +1,51 @@
+SCope 
+Quote:"look for the closest enclosing curly braces ({}) – this is its scope."
+Scope: that part before {} and within it.
+
+Local Variables: Private kinda
+
+Quote Summary:
+"Scope is defined as where a variable is accessible or can be used.
+(AP 3.8.A.1) Local variables are variables declared in the headers or bodies of blocks of code. Local variables can only be accessed in the block in which they are declared.
+(AP 3.8.A.1) Parameters to constructors or methods are also considered local variables. These variables may only be used within the constructor or method and cannot be declared to be public or private.
+(AP 3.8.A.2) When there is a local variable or parameter with the same name as an instance variable, the variable name will refer to the local variable instead of the instance variable within the body of the constructor or method."
+
+this Keyword
+Like this reaches the same named thing in the father {} another this goes to grandpa kinda. 
+also when calling a method (eg within namer() when calling namer (string etc) you call with this)
+
+there is no this object, usually this method or attribute.
+quote:" name on its own looks for the closest local variable, the parameter variable, whereas this.name refers to this object’s instance variable."
+
+Big note quote:"3.9.2 this as an Argument
+The this variable can be used anywhere you would use an object variable. You can even pass it to another method as an argument. Consider the classes below, Pay and Overtime. The Pay class declares an Overtime object and passes in this (the current Pay object) to its constructor which computes the overtime with respect to that Pay object. Try this code in the active code exercise below with the Show CodeLens button to trace through it step by step. Here is an image that shows how this, myPay and p all refer to the same object in memory."
+
+Quote summary:
+
+"3.9.4 Summary
+(AP 3.9.A.1) Within an instance method or a constructor, the keyword this acts as a special variable that holds a reference to the current object—the object whose method or constructor is being called.
+this.instanceVariable can be used to distinguish between this object’s instance variables and local parameter variables that may have the same variable names.
+(AP 3.9.A.2) The keyword this can be used to pass the current object as an argument in a method call.
+(AP 3.9.A.3) Class methods do not have a this reference."
+
+
+
+Unit 3 keywords
+public
+private
++static
++void
+class etc
+
+Unit 3 summary quote:
+"3.10.1 Concept Summary
+Class - A class defines a type and is used to define what all objects of that class know and can do.
+Compiler - Software that translates the Java source code (ends in .java) into the Java class file (ends in .class).
+Compile time error - An error that is found during the compilation. These are also called syntax errors.
+Constructor - Used to initialize fields in a newly created object.
+Field - A field holds data or a property - what an object knows or keeps track of.
+Java - A programming language that you can use to tell a computer what to do.
+Main Method - Where execution starts in a Java program.
+Method - Defines behavior - what an object can do.
+Object - Objects do the actual work in an object-oriented program.
+Syntax Error - A syntax error is an error in the specification of the program."
