@@ -1,0 +1,66 @@
+Methods usually publix
+EXPCEXPT HELPERS
+
+Maybe important part:
+Method Definition: write the method’s header and body code like below:
+// Step 3: Define the method in the class
+// method header
+public void methodName()
+{
+      // method body for the code
+}
+
+First create that object
+
+Void:No return value
+
+Non Void: Returns, you define type when creating method
+
+*Math.random
+
+
+Accessors
+A public methods that returns the private instance variable
+
++toString
+Returning objects in string
+
+Mutators/Setters
+Eg moveForward
+void
+
+Parameter: the input you give when calling the method (in theory)
+When you call it is arguement.
+
+
+Note:   quote "ava uses Call by Value when it passes arguments to methods and constructors. This means that a copy of the value in the argument is saved in the parameter variable. If the parameter variable changes its value inside the method, the original value outside the method is not changed. With primitive types like int and double, the argument value is copied into the parameter variable as expected. However, if you pass in an argument that holds a reference to an object, like a String or Person or Address or Turtle objects, the reference is copied, not the whole object. Java was designed this way to avoid copying large objects from method to method."
+Quote:"When you pass object references as parameters to constructors, those references refer to the same objects as the references in the caller. If the objects are immutable, like String objects it doesn’t matter at all. On the other hand, if the objects are mutable, meaning their instance variables can change after they are constructed, then storing the passed-in reference in an instance variable in your object can lead to surprising results: if some other code changes the object it will change for you too. If that’s not what you want, sometimes it makes sense to copy the object passed to the constructor and store the copy in the instance variable instead. How to make the copy will depend on the class of the object, but often you can just construct a new object of the appropriate class using values from the original object as shown below. This way the instance variable addr does not hold a reference to the original object initAddr, and the methods in the Person class cannot modify the state of the original object.
+
+Methods can also return objects
+
+
+
+Gicen Summary there: 
+"(AP 3.4.A.3) When a mutable object is a constructor parameter, the instance variable should be initialized with a copy of the referenced object. In this way, the instance variable does not hold a reference to the original object, and methods are prevented from modifying the state of the original object.
+(AP 3.6.A.1) When an argument is an object reference, the parameter is initialized with a copy of that reference; it does not create a new independent copy of the object. If the parameter refers to a mutable object, the method or constructor can use this reference to alter the state of the object. It is good programming practice to not modify mutable objects that are passed as parameters unless required in the specification.
+(AP 3.6.A.2) When the return expression evaluates to an object reference, the reference is returned, not a reference to a new copy of the object.
+(AP 3.6.A.3) Methods cannot access the private data and methods of a parameter that holds a reference to an object unless the parameter is the same type as the method’s enclosing class."
+
+static vs non static
+
+Static:Class method (for the class fixed)
+
+Note:"Class (static) methods can access or change the values of class (static) variables and can call other class (static) methods. However, they cannot access or change the values of (non-static) instance variables or call (nont-static) instance methods without being passed an instance of the class via a parameter."
+
+SİMİLAr logic on static vs non static variables.
+
+Summary quote:"(AP 3.7.A.1) Class methods cannot access or change the values of instance variables or call instance methods without being passed an instance of the class via a parameter.
+(AP 3.7.A.2) Class methods can access or change the values of class variables and can call other class methods.
+(AP 3.7.B.1) Class variables belong to the class, with all objects of a class sharing a single copy of the class variable. Class variables are designated with the static keyword before the variable type.
+(AP 3.7.B.2) Class variables that are designated public are accessed outside of the class by using the class name and the dot operator, since they are associated with a class, not objects of a class.
+(AP 3.7.B.3) When a variable is declared final, its value cannot be modified."
+
+
+Notes are quotes
+
+
