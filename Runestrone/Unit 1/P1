@@ -45,3 +45,31 @@ boolean: primive: true/false false
 Also learning to declare them: regular?
 
 Note: Can study the reference versions a bit. Returns null?
+
+
+
+
+
+Learning giving output
+println new line
+
+print no new line
+
+System.out.println/System.out.print(//here //)
+
+
+
+Going over basic operatons like:
+
++
+
+-
+
+%%
+
+/
+
+* 
+
+Maybe.
+
