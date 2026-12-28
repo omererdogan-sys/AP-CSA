@@ -1,0 +1,34 @@
+Same as P1
+Related to methods/class methods
+
+when void its non returning mdethod
+
+like public int(what it returns) //name (Type: parameter)
+
+Class methods/variables include statis (same for whole class
+
+
+
+Math Class
+
+Quote table: Expression	Minimum (inclusive)	Maximum (exclusive)	Possible values
+Math.random()	0.0	1.0	Over 9 quadrillion
+Math.random() * 100	0.0	100.0	Over 9 quadrillion
+(int)(Math.random() * 100)	0	100	100
+(int)(Math.random() * 50) + 25	25	75	50
+(int)(Math.random() * max)	0	max	max
+(int)(Math.random() * range) + min	min	min + range	range
+(int)(Math.random() * (max - min)) + min	min	max	max - min
+
+
+
+Quote summary: (AP 1.11.A.1) The Math class is part of the java.lang package. Classes in the java.lang package are available by default.
+(AP 1.11.A.2) The Math class contains only class (static) methods. They can be called using Math.method(); for each method.
+(AP 1.11.A.2) The following static Math methods are part of the Java Quick Reference:
+int abs(int) : Returns the absolute value of an int value (which means no negatives).
+double abs(double) : Returns the absolute value of a double value.
+double pow(double, double) : Returns the value of the first parameter raised to the power of the second parameter.
+double sqrt(double) : Returns the positive square root of a double value.
+double random() : Returns a double value greater than or equal to 0.0 and less than 1.0 (not including 1.0)!
+(AP 1.11.A.3) The values returned from Math.random() can be manipulated to produce a random int or double in a defined range.
+(int)(Math.random() * range) + min moves the random number into a range starting from a minimum number. The range is the (max - min + 1). For example, to get a number in the range of 5 to 10, use the range 10-5+1 = 6 and the min number 5: (int)(Math.random()*6) + 5.
