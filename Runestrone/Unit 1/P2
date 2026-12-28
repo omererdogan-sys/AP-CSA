@@ -1,0 +1,29 @@
+From mind guess,gn etc looking at source maybe
+
+Introductionary topics like
+
+Variables and Data Types
+
+Data Types
+
+String: reference "xyz" null
+
+Integer
+
+Double
+
+Boolean
+
+The reference versions above
+
+int:primitive 1 0
+
+double: primitive:1.5 0.0
+
+boolean: primive: true/false false
+
+
+
+Also learning to declare them: regular?
+
+Note: Can study the reference versions a bit. Returns null?
