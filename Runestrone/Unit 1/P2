@@ -1,1 +1,42 @@
+Same condition as P1
+
+We went firstlt over assigning or maybe editing the variables we created potantionally like x+=5; and the like of editing, or changing
+
+
+Casting IMPORTANT
+Turnng Strings into int eg and vice versa and suchve like this
+
+I believe like this:
+abc= (int) abcString considering abc is an integer.
+
+Rounding: The way integers round to lower one.
+
+Range
+Integer.MIN_VALUE to Integer.MAX_VALUE
+
+
+
+
+Compound operators:
+
+Basically lets say operator (eg - + %) is a
+ x a=10
+
+Technical parts
+
+Learning such:
+
+Class
+
+Object
+
+attribute
+
+Method 
+
+LEarning Packages (I think premade method/classes maybe) OR LIBRARIES
+
+NOTE CHECK LEARNING PACKAGES MORE. AND LIBRARIES
+
+
 
